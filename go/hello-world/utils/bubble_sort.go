@@ -1,4 +1,4 @@
-package main
+package utils
 
 // BubbleSort 将 nums 中的整数按升序原地排序。
 func BubbleSort(nums []int) {
